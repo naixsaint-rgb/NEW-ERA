@@ -87,9 +87,10 @@ Todos los campos son texto; vacío está permitido, inventar no.
    Si te piden añadir a un archivo que ya existe, añade tus filas **al final** de `rows` sin tocar ni
    reordenar las que había.
 2. **El dosier** solo si la idea es un tema nuevo, con estos apartados en tono descriptivo ("la fuente
-   sostiene", "el ensayo reporta") y con enlaces: `tesis`, `defensores`, `mecanismos`,
-   `consenso_y_quien_lo_paga`, `lo_enterrado`, `protocolos`, `riesgos_reportados`, `fuentes`,
-   `ideas_para_probar_y_medir_en_casa`.
+   sostiene", "el ensayo reporta") y con enlaces, con estas claves exactas: `tesis` (texto),
+   `defensores`, `mecanismos` (listas), `consenso_y_quien_lo_paga` (texto), `lo_enterrado`,
+   `protocolos_reportados`, `riesgos_reconocidos_por_defensores`, `fuentes_heterodoxas`,
+   `ideas_para_la_app` (listas). Si el proyecto ya tiene dosieres, copia sus claves.
 3. **Un informe corto** como respuesta final, en este orden: cuántas filas has añadido y dónde; una tabla
    de una línea por estudio (estudio, año, tipo, n, cifra, dirección, quién lo pagó); lo enterrado; lo que
    no pudiste consultar. Si encontraste menos de tres estudios, o ves huecos claros, termina con la línea
