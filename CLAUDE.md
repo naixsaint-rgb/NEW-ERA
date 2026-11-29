@@ -27,6 +27,22 @@ estudios: `catalogo/`. Decisiones del promotor: `docs/vault/01-promotor/`.
   La comprobación es documental (la cita existe, la cifra aparece), nunca un juicio.
 - La app no promete curas: presenta lo que cada fuente reporta y deja probar y medir.
 
+## Sabiondo: cada idea del promotor se busca sola (orden del promotor, 29/11/2026)
+- Agente en `.claude/agents/sabiondo.md` (Sonnet) y su comprobador `.claude/agents/sabiondo-comprueba.md`
+  (Haiku). Guía: `docs/vault/metodo/SABIONDO.md`.
+- **Cuándo**: cada vez que el promotor nombre un tratamiento, una sustancia, una terapia, un aparato o algo que
+  ha oído, se lanza Sabiondo **sin preguntar**, en segundo plano, y se sigue con lo demás. También si dice
+  "Sabiondo". Antes se mira `catalogo/data/` y `docs/vault/investigacion/` por si ya está.
+- **Destino en NEW-ERA**: las filas van **al final** de `catalogo/data/<tema>.json` del tema que encaje (nunca se
+  reordena: el id de cada fila es su posición). Si no encaja en ninguno, tema nuevo con su dosier.
+- **Después**: `sabiondo-comprueba` rellena `verificacion` y añade los nombres al final de
+  `catalogo/grupos/<tema>.json`; `python3 -I tools/build_catalogo_app.py`; tests del catálogo; commit
+  `feat(catalogo): ...` y push; una línea en `docs/vault/investigacion/ideas-promotor.md` (fecha, idea, tema,
+  filas). Se le cuenta al promotor en tres líneas.
+- **Opus**: solo si Sabiondo termina con `PIDE SEGUNDA PASADA` (menos de tres estudios o huecos claros); se
+  repite esa idea con el mismo agente y modelo Opus.
+- Esta regla es la autorización permanente (HIPOTENUSA del 29/11/2026) para este flujo del catálogo.
+
 ## Reglas de trabajo
 - Coste cero o casi cero en servicios. Lo inevitable: Google Play 25 USD, Apple Developer 99 USD/año
   (o exención ONG). El hardware lo compra la familia.

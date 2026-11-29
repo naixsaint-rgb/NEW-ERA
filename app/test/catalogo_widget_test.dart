@@ -1,3 +1,6 @@
+import 'dart:convert';
+import 'dart:io';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:newera/core/contexto.dart';
@@ -33,11 +36,15 @@ void main() {
     await pasar(tester, const Duration(seconds: 1));
 
     expect(find.textContaining('Nadie hace de juez'), findsOneWidget);
-    expect(find.textContaining('647'), findsWidgets); // "N de 647"
+    // Total real del catálogo: Sabiondo añade filas y el número cambia.
+    final total = (jsonDecode(
+      File('assets/catalogo/indice.json').readAsStringSync(),
+    ) as Map)['total_filas'];
+    expect(find.textContaining('$total'), findsWidgets); // "N de total"
 
     await tester.enterText(find.byKey(ClavesUi.buscadorCatalogo), 'MIND');
     await pasar(tester, const Duration(seconds: 1));
-    expect(find.text('647 de 647'), findsNothing);
+    expect(find.text('$total de $total'), findsNothing);
 
     final catalogo = await tester.runAsync(
       () => const CatalogoRepositorio().cargar(),
