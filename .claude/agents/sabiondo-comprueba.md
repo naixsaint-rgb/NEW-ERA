@@ -16,6 +16,7 @@ Te dan un archivo JSON con `rows` y te dicen qué filas son nuevas. Para cada un
 2. Escribe en `verificacion`, empezando exactamente por una de estas frases:
    - `cita encontrada; cifra coincide`
    - `cita encontrada; cifra no coincide (<lo que dice la fuente>)`
+   - `cita encontrada; sin cifra que comprobar` (la fila no trae número: la afirmación aparece en la fuente)
    - `página existe`
    - `página no accesible`
    - `sin verificar`
