@@ -17,5 +17,5 @@
 - Se queda en iPhone. El promotor ha comprado un Apple Watch Series 12 (19/12/2026).
 - Según Apple: hasta 24 h de uso normal y 38 h en ahorro; requiere iPhone 11 o posterior con iOS 27, y el
   iPhone 12 mini está en la lista de iOS 27 (https://support.apple.com/en-us/148589,
-  https://www.apple.com/os/ios/). Que sea el modelo GPS + Cellular está por confirmar con el promotor.
+  https://www.apple.com/os/ios/). Es el modelo GPS + Cellular (confirmado por el promotor el 19/12/2026).
 - La app del reloj (watchOS, Swift) y las alarmas del iPhone dependen de la cuenta de Apple Developer.
