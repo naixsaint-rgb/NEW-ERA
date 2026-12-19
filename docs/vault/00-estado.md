@@ -1,6 +1,6 @@
 # NACHO · Estado del proyecto
 
-Actualizado: 2026-11-19 (sesión 4). Plan vigente: [[planes/PLAN-v3]]. Interfaz: [[specs/interfaz-ios]]. Método del catálogo: [[metodo/METODO-base-de-datos-sin-juez]].
+Actualizado: 2026-12-19 (sesión 5). Plan vigente: [[planes/PLAN-v3]]. Interfaz: [[specs/interfaz-ios]]. Método del catálogo: [[metodo/METODO-base-de-datos-sin-juez]].
 
 ## Dónde estamos
 - HIPOTENUSA dada el 12/10/2026 para la semana 1 del plan v3.
@@ -40,6 +40,10 @@ Actualizado: 2026-11-19 (sesión 4). Plan vigente: [[planes/PLAN-v3]]. Interfaz:
   (`specs/ios-alarmkit.md`). ADR-0012. Esquema local 9. 524 tests y 51 en safety_core.
   Mapa de calles descargado en el móvil, sin teselas remotas (ADR-0013): hecho y probado solo con un archivo de
   prueba; falta lanzar el flujo «Mapas» en GitHub y comprobar tamaños y rótulos con datos reales. 546 tests.
+- Sesión 5 (29/11): Sabiondo, el agente que busca cada idea del promotor sin juez, con su comprobador y regla fija
+  en `CLAUDE.md`. Catálogo con presencia simulada (44 filas) y tema nuevo Ray Peat (72): 16 temas, 763 filas.
+- Bloqueo detectado el 19/12: el flujo «Mapas» no se puede lanzar porque `main` solo tiene el README; GitHub solo
+  ofrece los flujos manuales que están en la rama principal. Sin la Release `mapas`, la app no tiene mapa que bajar.
 - Pendiente de la sesión 2: lo que no existe sigue marcado "llega en la semana N" (pulso, pasos y sueño con el reloj;
   vistas Ayer y Semana con respuestas). El aviso a la familia que anuncian Hoy y Resumen es el escalado
   configurado; el envío real llega en la semana 4 del plan.
