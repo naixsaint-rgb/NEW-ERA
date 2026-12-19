@@ -99,14 +99,20 @@ abstract final class CifradoSobres {
   /// Bytes de la etiqueta de autenticación que van al final del contenido.
   static const bytesEtiqueta = 16;
 
+  /// [nonceFijo] es SOLO para pruebas (vectores compartidos con el reloj,
+  /// `test/vectores_reloj_test.dart`): fuera de ellas se deja nulo y el
+  /// nonce sale al azar, como siempre. Repetir un nonce con la misma clave
+  /// rompe AES-GCM.
   static Future<SobreSellado> cifrar(
     List<int> claro, {
     required LlavesCirculo llaves,
     required String ulid,
+    List<int>? nonceFijo,
   }) async {
     final caja = await _aes.encrypt(
       claro,
       secretKey: llaves._claveSobres,
+      nonce: nonceFijo,
       aad: _aad(ulid, llaves.version),
     );
     return (

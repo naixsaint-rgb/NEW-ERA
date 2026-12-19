@@ -123,6 +123,24 @@ jobs:
           flutter pub get
           flutter build ios --debug --no-codesign
 
+  # Núcleo del reloj (watch/NewEraNucleo): protocolo y cifrado del cartero en
+  # Swift, comprobado contra los vectores que genera el código Dart
+  # (app/test/vectores_reloj_test.dart). Corre en macOS (CryptoKit).
+  reloj:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+      - name: Elegir el Xcode más reciente
+        run: |
+          XC=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)
+          echo "Xcode elegido: $XC"
+          sudo xcode-select -s "$XC"
+          xcodebuild -version
+          swift --version
+      - name: Pruebas del núcleo del reloj
+        working-directory: watch/NewEraNucleo
+        run: swift test
+
   apk:
     needs: pruebas
     runs-on: ubuntu-latest

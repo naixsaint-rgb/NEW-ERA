@@ -1,0 +1,338 @@
+{
+  "comentario": "SOLO PARA PRUEBAS. Generado por app/test/vectores_reloj_test.dart (GENERAR_VECTORES_RELOJ=1). Clave, ids y textos inventados.",
+  "clave_circulo": "9b068fcf176269423e2644b8635d1f1d6ffe4a4d3f18b3dd9bf52e7d9a507781",
+  "version_clave": 1,
+  "circulo_id": "circulo-prueba-reloj",
+  "token": "0d58857b00a0ae1464ef8ec34ef38d701e79ee27fc182f59f4a8dbaa31f3b6c7",
+  "clave_sobres": "1cf20ee129cbfa84ac9fda993cb190c99200eb07d5505d4e8cd15f40e0e78774",
+  "clave_clips": "835c268eedcbb345f2963a2353529428c53712bd935d5ccfcf844f992d917fed",
+  "canal_realtime": "aviso_0ca149668f076a1ac177b652403536fe10172e474d1feed6975f462a23d65e58",
+  "temas_aviso": [
+    {
+      "miembro_id": "familiar-prueba-1",
+      "tema": "262ad5c0376566454783c8995f94fd11208a45945f4e7e1468d7f4dba86be8dc"
+    },
+    {
+      "miembro_id": "familiar-prueba-2",
+      "tema": "7b2c9c773bbacc93f1fdb1b928b82b0e99aadd2bcf6d2e7cac1397d47917dfa2"
+    }
+  ],
+  "ntfy": {
+    "servidor": "https://ntfy.sh",
+    "cuerpo": "NEW-ERA: hay un aviso. Abre la app.",
+    "titulo": "NEW-ERA",
+    "etiquetas": "bell",
+    "enlace": "newera://hoy"
+  },
+  "formato_evento": 1,
+  "bloque": 256,
+  "ulids": [
+    {
+      "tiempo_ms": 1797681600123,
+      "aleatorios": [
+        3,
+        10,
+        17,
+        24,
+        31,
+        6,
+        13,
+        20,
+        27,
+        2,
+        9,
+        16,
+        23,
+        30,
+        5,
+        12
+      ],
+      "ulid": "01MA72RNKV3AHRZ6DMV29GQY5C"
+    },
+    {
+      "tiempo_ms": 1797681600123,
+      "aleatorios": [
+        31,
+        26,
+        21,
+        16,
+        11,
+        6,
+        1,
+        28,
+        23,
+        18,
+        13,
+        8,
+        3,
+        30,
+        25,
+        20
+      ],
+      "mismo_milisegundo_que_el_anterior": true,
+      "ulid": "01MA72RNKV3AHRZ6DMV29GQY5D"
+    },
+    {
+      "tiempo_ms": 1797681600124,
+      "aleatorios": [
+        31,
+        26,
+        21,
+        16,
+        11,
+        6,
+        1,
+        28,
+        23,
+        18,
+        13,
+        8,
+        3,
+        30,
+        25,
+        20
+      ],
+      "ulid": "01MA72RNKWZTNGB61WQJD83YSM"
+    }
+  ],
+  "sobres": [
+    {
+      "descripcion": "ficha_creada de un medicamento (con comillas y acentos)",
+      "ulid": "01MA462BM00369CFJNRVY147AD",
+      "version_clave": 1,
+      "remitente": "movil-familiar-prueba",
+      "nonce": "EBESExQVFhcYGRob",
+      "contenido": "lpPtj4kMS+sZ0glU6a7Of31rDco8pBzOmdwZCGxssUrH1KR26ObwxiMVYrYtXK+4UDis+Mc82RkQFgDDDPRHDdYx85attv7F1JBMus++jQ/Dfbgjfk/rMBZ8RYBijsM1dZBgFCHlthkHuC62oulosQiZL3PG1sOMXLX1nCPUcwwKO3lykSszZ4k7QDbwcUeb6h1RT9LzRXlYQRhEm0WbYzXtMmAl/FrG1EvS1Bh96NiP9kOTOuFE9rDNPGsdhp369xjmUP+Nf1JXWCfij5vsR7/IxTrNU7U1IwXTcQ7UoJwRQxMl+jSNSCwP05XU5qoVEUVRW0fgutmaQxd9o1khq36zdLdbOgX3IxxV0Xbr7EovtOA5niQeEH3qHpDWULUqMb33+C5yiMfVRpLNzd9iaxPaH2y7irgUvkS/gY7BeDFSat1Xw75R66O6AVbxUdwtSoQJlESXFlbr/KuHvDfxLJnmQhh9qBb91thC+zu656lCzZJb77a1kLHFQwJaXpKG0Db+sZXyz8k2lsVdGGJF8dlwYGpEFX+CmUFcN4Ay+NAV9qv5yyQz8XoO+H8oED870E52qKQ9J4MTBraGtSEegDnHAs4EMOw2dKYDQ5vWCchXM72CRRx3MWnTC1TXW4wb0qYE5DnDaDyi9biCGQZDCKuEqtbK+3EZ9AY9SBGaUZsjNFFsQuNw1CuWRmfrty7rPVm7/qqJYXLaNCfenzfRusS1hh+Y4k1NkToc0N5jiM0/X4WE3PSrilS/l+MwcovffFb4TN/6Ddh84pxsK0qJ+HbpvOMGw8pvmIjHsq52VUfe4sPR61Ph+Z3RqSquAb0ah+zXm5DOTltXTP1L8xJG49xK+ej5gtE9iYlmLaYoe6+zN54SwpcHll/3aQIgZmwZh464aCuBhF00/T3+Hv5KyZQ+o/e4atcPOpz2p6WGNFz0khZN1msbOWlIZEkrJ/TXTpTNLH9ToJVKmxmsX+EEKC7hjzdPxTb/hR+lw4K2cptQUNqDztHcKBIEwnVqNZ6KbQb1mBaeI4UoiYtE6hveYg==",
+      "claro_base64": "eyJmIjoxLCJ1bGlkIjoiMDFNQTQ2MkJNMDAzNjlDRkpOUlZZMTQ3QUQiLCJjaXJjdWxvSWQiOiJjaXJjdWxvLXBydWViYS1yZWxvaiIsImF1dG9yIjoiZmFtaWxpYXItcHJ1ZWJhLTEiLCJkaXNwb3NpdGl2byI6Im1vdmlsLWZhbWlsaWFyLXBydWViYSIsInRpcG8iOiJmaWNoYV9jcmVhZGEiLCJzdWpldG8iOiJtZWQtcHJ1ZWJhLTEiLCJvY3Vycmlkb0VuIjoxNzk3NTg0NDAwMDAwLCJyZWdpc3RyYWRvRW4iOjE3OTc1ODQ0MDAwMDcsInBheWxvYWQiOiJ7XCJ0aXBvXCI6XCJtZWRpY2FtZW50b1wiLFwiZmlsYVwiOntcImlkXCI6XCJtZWQtcHJ1ZWJhLTFcIixcInBlcnNvbmFfaWRcIjpcInBlcnNvbmEtcHJ1ZWJhXCIsXCJub21icmVcIjpcIk1lZGljYW1lbnRvIGRlIHBydWViYSA1IG1nXCIsXCJub21icmVfcGFyYV9wZXJzb25hXCI6XCJMYSBcXFwiYmxhbmNhXFxcIiBwZXF1ZcOxYVwiLFwiZm9ybWFcIjpcImNvbXByaW1pZG9cIixcImNvbG9yXCI6XCJibGFuY29cIixcImZvdG9fY2FqYV9pZFwiOm51bGwsXCJmb3RvX3Bhc3RpbGxhX2lkXCI6XCJmb3RvLXBydWViYS0xXCIsXCJyZWdpc3Ryb19jaW1hXCI6bnVsbCxcImNyZWFkb19lblwiOjE3OTc1ODQ0MDAwMDAsXCJyZXRpcmFkb19lblwiOm51bGx9fSIsImNvcnJpZ2VBIjpudWxsfSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg",
+      "evento": {
+        "ulid": "01MA462BM00369CFJNRVY147AD",
+        "circuloId": "circulo-prueba-reloj",
+        "autor": "familiar-prueba-1",
+        "dispositivo": "movil-familiar-prueba",
+        "tipo": "ficha_creada",
+        "sujeto": "med-prueba-1",
+        "ocurridoEn": 1797584400000,
+        "registradoEn": 1797584400007,
+        "payload": "{\"tipo\":\"medicamento\",\"fila\":{\"id\":\"med-prueba-1\",\"persona_id\":\"persona-prueba\",\"nombre\":\"Medicamento de prueba 5 mg\",\"nombre_para_persona\":\"La \\\"blanca\\\" pequeña\",\"forma\":\"comprimido\",\"color\":\"blanco\",\"foto_caja_id\":null,\"foto_pastilla_id\":\"foto-prueba-1\",\"registro_cima\":null,\"creado_en\":1797584400000,\"retirado_en\":null}}",
+        "corrigeA": null
+      }
+    },
+    {
+      "descripcion": "ficha_creada de una versión de pauta",
+      "ulid": "01MA462CK8BEHMQTX0369CFJNR",
+      "version_clave": 1,
+      "remitente": "movil-familiar-prueba",
+      "nonce": "ICEiIyQlJicoKSor",
+      "contenido": "yuaSEmwqpbIchkeo064NoIx1g8jwe4FKlyxfgUf/FbRRfgEhuAJ3XgS+P4AGrqv8bIMDoVswBkCbqYFjFJiMirDV+LATMaoRnBVv5CI3Ll0pln3q2Pkgw7ENo5OkzoA8TugjS7Zdk6ltDDv8536uQiRvkiPMULJNwFfcodXeu6+yEcyBvvF6H4IDxYVXPKkFfL4qwWt1bDyovnAuLTi5LgeX9sVnueN4NAqHwfPB3NkoY2HOdYYF+7SONCHFuKqFOuWjrGVKSl7g4n0ZO2qVE0/dF5Eam2yAlblalDbCipt+knyQkKjPgKe9Lf+moQgm8jUDCBeBJcdfhV+35XFIjJd33ylpKPRXjXRMywf7EQA2Gsr9IajRz1IA7a92aOPF3DZEArJ1Sg0JqK7LpIy3Bk2ZWNMyJWaHD3BtN9z9gQFJul75pT3QIMVRLlMS9mgWCQGZZ0IuPQqsJEvQE9QoZE9J1xwIXwomKZITpjvIbz5lRQeaP5m2D5y+//jZ54ZfDYjh38nNZwdhjKi452VHJl9aROo/3x7IYXTEyuveSpQCnu+YfdtwxkG6VKHlu2e2YGWqW83sTU2ay4xIR3iwGLUkL3QEwFDSib/uC4KmyVWRt7MHUwufs4lDpt3suAlpQ+1R+Q3U3LhwR0JC0RX5MQYh3v+1ZDd+yNhMDd/NY7xHgDOuJY1f0tWPf8n1tA/yqX52vRdEiB7GuEUE9N+TygpZw2iYDA61ZlgbWqHypzEYTYyD2nUOI3qrSpOnxBhsuUs2yDcV6jP84J2OF122ohg6batykENAVNwySteh/Xc7/hXRyjUioT8n01Fc+/K7DKPARDM2HnIRjICoU6O440rf6WpW/Joszx3cVgi8/ntliiUjSXyJ2vP8shGH+2tRQkc3Nvx+lUYhJXNtiUGwYvi7E5X0k9Vo/ttD6PQGVayZDUsiEe7SwQH7nyh+RT2n/2oYMYwlXcLbG9pjSLhNRPTFMUtNLHQFfglxfJw05S4DPrDTQKC6xJGTjWCNxa3oZyAtkahCEQotmsfA+1lrDFCIiZy3lKx+S4rd3Iu2exYTf6wLNpqCNzRxqGQ4gsomH4gPfgnsNDi6aPMO2/oL5+sOWYjBc06HQCA2jFg8H1kgZeuElEtaQ3AyTczdQz16XkJ+QKLLOENs5ByOZVTHt2SXeIwOoEE+4ckLJcupMYWpCyoATIxgrKOl0LsdLvqx3K61wWlkqCXjOPWVLWf2pY9OjrHx8t5B3a0ngWEsPS7gykogXEnj+oCEGCUOIivFE+ZPG/GTU5YDwBmi5MnMXoSPnHKL1eTcNiGBwbEd858frn4CAjAP/5xEdkSFeWXoGqgoCfOcnIkxjkNwcj2zcBTI1uhYgeyosX1hRlBkZOE=",
+      "claro_base64": "eyJmIjoxLCJ1bGlkIjoiMDFNQTQ2MkNLOEJFSE1RVFgwMzY5Q0ZKTlIiLCJjaXJjdWxvSWQiOiJjaXJjdWxvLXBydWViYS1yZWxvaiIsImF1dG9yIjoiZmFtaWxpYXItcHJ1ZWJhLTEiLCJkaXNwb3NpdGl2byI6Im1vdmlsLWZhbWlsaWFyLXBydWViYSIsInRpcG8iOiJmaWNoYV9jcmVhZGEiLCJzdWpldG8iOiJwYXV0YS1wcnVlYmEtMS12MSIsIm9jdXJyaWRvRW4iOjE3OTc1ODQ0MDEwMDAsInJlZ2lzdHJhZG9FbiI6MTc5NzU4NDQwMTAwNywicGF5bG9hZCI6IntcInRpcG9cIjpcInBhdXRhXCIsXCJmaWxhXCI6e1wiaWRcIjpcInBhdXRhLXBydWViYS0xLXYxXCIsXCJwYXV0YV9pZFwiOlwicGF1dGEtcHJ1ZWJhLTFcIixcInZlcnNpb25cIjoxLFwibWVkaWNhbWVudG9faWRcIjpcIm1lZC1wcnVlYmEtMVwiLFwicGVyc29uYV9pZFwiOlwicGVyc29uYS1wcnVlYmFcIixcImRvc2lzXCI6XCIxIGNvbXByaW1pZG9cIixcImhvcmFzXCI6XCJbXFxcIjA5OjAwXFxcIixcXFwiMjE6MDBcXFwiXVwiLFwiZGlhc19zZW1hbmFcIjoxMjcsXCJjb21wYXJ0aW1lbnRvXCI6XCJtYcOxYW5hXCIsXCJ2b3pfaWRcIjpudWxsLFwiY29tcHJvYmFjaW9uXCI6XCJmb3RvXCIsXCJzZWd1bmRvc192aWRlb1wiOjEwLFwiem9uYV9ob3JhcmlhXCI6XCJFdXJvcGUvTWFkcmlkXCIsXCJ2aWdlbnRlX2Rlc2RlXCI6MTc5NzU4NDQwMDAwMCxcImFjdGl2YVwiOnRydWUsXCJtb3Rpdm9cIjpudWxsLFwiY3JlYWRhX3BvclwiOlwiZmFtaWxpYXItcHJ1ZWJhLTFcIixcImNyZWFkYV9lblwiOjE3OTc1ODQ0MDAwMDB9fSIsImNvcnJpZ2VBIjpudWxsfSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIA==",
+      "evento": {
+        "ulid": "01MA462CK8BEHMQTX0369CFJNR",
+        "circuloId": "circulo-prueba-reloj",
+        "autor": "familiar-prueba-1",
+        "dispositivo": "movil-familiar-prueba",
+        "tipo": "ficha_creada",
+        "sujeto": "pauta-prueba-1-v1",
+        "ocurridoEn": 1797584401000,
+        "registradoEn": 1797584401007,
+        "payload": "{\"tipo\":\"pauta\",\"fila\":{\"id\":\"pauta-prueba-1-v1\",\"pauta_id\":\"pauta-prueba-1\",\"version\":1,\"medicamento_id\":\"med-prueba-1\",\"persona_id\":\"persona-prueba\",\"dosis\":\"1 comprimido\",\"horas\":\"[\\\"09:00\\\",\\\"21:00\\\"]\",\"dias_semana\":127,\"compartimento\":\"mañana\",\"voz_id\":null,\"comprobacion\":\"foto\",\"segundos_video\":10,\"zona_horaria\":\"Europe/Madrid\",\"vigente_desde\":1797584400000,\"activa\":true,\"motivo\":null,\"creada_por\":\"familiar-prueba-1\",\"creada_en\":1797584400000}}",
+        "corrigeA": null
+      }
+    },
+    {
+      "descripcion": "ficha_creada de una foto (bytes inventados)",
+      "ulid": "01MA462DJGPSWZ258BEHMQTX03",
+      "version_clave": 1,
+      "remitente": "movil-familiar-prueba",
+      "nonce": "MDEyMzQ1Njc4OTo7",
+      "contenido": "3Mw9kp9H+KTfTb6RpS7cVNtfqNjpSwwSKXt+QkNjqg1eIITjUVz0t6jHT8VUrhQCCUf06fjGQ8F8hGjoDJwuiW6oNZkczofcgSDjSHtf7b7CwHIFnx/dI2jY3wmakNnhC39wu/3bUUCi7PO+WfA5Z0M4ZU98+u3QqTtc+BV0oNeBbmnpewfdbzsQLoK+u/x2+x36LqmbQjoIm0HCF9zyQ2EBW0aqRU+Tv/QaQKPBSDHdwOEMOju5s2GH5VF8uoJu1M91VW2IkwFyIUuzJP7LK/xDk+YLqTNUXE9ZrvpHimsIiHkJOz20ZLXrLuZsMMOhjRRqenr9rUu1rgxDNKQSvvvT1EryTcEFH6p5h2XGdkbPzoEtR3Jz0YE7pVlUppiZ23daJRMQ9UguV08V7fUo2cLnDsVxbMNNDknyDiermacVQ0RhixWx9L2AhxepOMazEVixcnBRm4PUukFcSRZV+wUmGp/miQth496DJ1pFJiOr/gBSREWGhgLUPR8rve+64QAQXzB5PGDt4qDQHaiJfoXx88y07ZSIvBtlkqh1duE2IogCiPBakQy6L2B+xnvdv5yJ18XkMDKt0BxODPeElOIY7/ix084NsrKm8Bl4ak04TQC+dJwQy3lEj896qi4++jPfw/6zcysjspX7OzzdKj/UTR8VNOxu9M7SipwFKA5bMyuYaFNeyUDLStDdG6NJ",
+      "claro_base64": "eyJmIjoxLCJ1bGlkIjoiMDFNQTQ2MkRKR1BTV1oyNThCRUhNUVRYMDMiLCJjaXJjdWxvSWQiOiJjaXJjdWxvLXBydWViYS1yZWxvaiIsImF1dG9yIjoiZmFtaWxpYXItcHJ1ZWJhLTEiLCJkaXNwb3NpdGl2byI6Im1vdmlsLWZhbWlsaWFyLXBydWViYSIsInRpcG8iOiJmaWNoYV9jcmVhZGEiLCJzdWpldG8iOiJmb3RvLXBydWViYS0xIiwib2N1cnJpZG9FbiI6MTc5NzU4NDQwMjAwMCwicmVnaXN0cmFkb0VuIjoxNzk3NTg0NDAyMDA3LCJwYXlsb2FkIjoie1widGlwb1wiOlwiZm90b1wiLFwiZmlsYVwiOntcImlkXCI6XCJmb3RvLXBydWViYS0xXCIsXCJtaW1lXCI6XCJpbWFnZS9qcGVnXCIsXCJjcmVhZGFfZW5cIjoxNzk3NTg0NDAwMDAwLFwiYnl0ZXNcIjpcIi8vNzkvUHY2K2ZqMzl2WDA4L0x4OE8vdTdlenI2dW5vXCJ9fSIsImNvcnJpZ2VBIjpudWxsfSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA=",
+      "evento": {
+        "ulid": "01MA462DJGPSWZ258BEHMQTX03",
+        "circuloId": "circulo-prueba-reloj",
+        "autor": "familiar-prueba-1",
+        "dispositivo": "movil-familiar-prueba",
+        "tipo": "ficha_creada",
+        "sujeto": "foto-prueba-1",
+        "ocurridoEn": 1797584402000,
+        "registradoEn": 1797584402007,
+        "payload": "{\"tipo\":\"foto\",\"fila\":{\"id\":\"foto-prueba-1\",\"mime\":\"image/jpeg\",\"creada_en\":1797584400000,\"bytes\":\"//79/Pv6+fj39vX08/Lx8O/u7ezr6uno\"}}",
+        "corrigeA": null
+      }
+    },
+    {
+      "descripcion": "toma_confirmada desde el reloj",
+      "ulid": "01MA6RGX70147ADGKPSWZ258BE",
+      "version_clave": 1,
+      "remitente": "reloj-prueba",
+      "nonce": "QEFCQ0RFRkdISUpL",
+      "contenido": "Ww80R5MwG3a4I5Ir8dQgvFZQjHobfm7gxvXfstQiCJGS+By2/ln3THmhyrZL2osx5n4DyZe0MDsZxb9b9bT/YRom5YDNxu3/tDGOg49LQ2KYwLRbz4uGNbNvNigr/RljG/mgprgoH3uq9sNUS9jF53URC8tFcHddNz2/r6AhO+FDn7bFd9u2mYXwk3URmU+qddyIyMYNM0Vrzd0RyMMgAcDQHEFDDP5IV8RHMDHNqWb56TorXtQXgnN8HRayAJgKRG2ay4rtR8LG1CKrnqzDGrGN+6WKMeMuMZmMKG6N1KehuMEg2FVueltVvWxUjpcz1xG2bcLPQJjKqmzH7xZwBC1JDgqoxnl7U5j+6d1uarbBPHG49Ci3/ZJpyr9p3UA66mckvFNHEsfuWPL0eDRqH2mQm2HhFWfZk608pBClfoMMsCqATTOu/2um8ZeBgrRPJA0+izBZ1UeXYfUO+bFC3HiS3Mk65Qk1U4NvgEuD20Jqc+v1JcHamnJABS1E8yQzjuQynAo2zt6rvgIrqfuUH/Bgyyv1lWB7L7EwCXEADiY3+AkvnQ7pSrUCG131eNvex+zyWsd1NUCas0a2V5epCtzjrkdd69Oiy2bDd+THKDBgG4mTU+zLcnxnYfa2Aemxa2SGmuP9Db//HGLA33NaZjRBVJNT1gwArrJ6NP+QeA8+Xm36OuqiZCvZIzWJY6Fd",
+      "claro_base64": "eyJmIjoxLCJ1bGlkIjoiMDFNQTZSR1g3MDE0N0FER0tQU1daMjU4QkUiLCJjaXJjdWxvSWQiOiJjaXJjdWxvLXBydWViYS1yZWxvaiIsImF1dG9yIjoicGVyc29uYS1wcnVlYmEiLCJkaXNwb3NpdGl2byI6InJlbG9qLXBydWViYSIsInRpcG8iOiJ0b21hX2NvbmZpcm1hZGEiLCJzdWpldG8iOiJwYXV0YS1wcnVlYmEtMV8yMDI2MTIxOV8wOTAwIiwib2N1cnJpZG9FbiI6MTc5NzY3MDg2MDAwMCwicmVnaXN0cmFkb0VuIjoxNzk3NjcwODYwMDA3LCJwYXlsb2FkIjoie1wib3JpZ2VuXCI6XCJyZWxvalwifSIsImNvcnJpZ2VBIjpudWxsfSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA=",
+      "evento": {
+        "ulid": "01MA6RGX70147ADGKPSWZ258BE",
+        "circuloId": "circulo-prueba-reloj",
+        "autor": "persona-prueba",
+        "dispositivo": "reloj-prueba",
+        "tipo": "toma_confirmada",
+        "sujeto": "pauta-prueba-1_20261219_0900",
+        "ocurridoEn": 1797670860000,
+        "registradoEn": 1797670860007,
+        "payload": "{\"origen\":\"reloj\"}",
+        "corrigeA": null
+      }
+    },
+    {
+      "descripcion": "pregunta_respondida",
+      "ulid": "01MA6VXVHGCFJNRVY147ADGKPS",
+      "version_clave": 1,
+      "remitente": "reloj-prueba",
+      "nonce": "UFFSU1RVVldYWVpb",
+      "contenido": "LvEJsFga80zuBh0ynSiK1r7eMR750qZD09UBXf+qQNsoyo60TTNyLtXR76JuiMF3FETx5kVEJnx+BFhRIlb7UHGnhwNgx+802A/DLwMO+/458yOqr9DFc5abn47cy21VInvATtez5/j6+hHQ0kQ3ZcHifCL08U6lK3nFMs2joFiT/NhalF631VFBHpvvq7yjUdit1nYxqd/5HSAN4AkawlcXwYb0J/8/37OwV+8xLQ1vAFfxaGq5oB2COqObeZKrJhUCxwek+Mmux1n8SLWFeqbqkFeJe/FW1Od/nVYLD0pFru3PfPLTesftIdBQbger4/xQEGpz5PzHpaSn/YdZKEl40R7yhvZQo+K1zdgHOt6/ISnLko9m+K76tIKh98RFG25TxsfrlPYZZxvFav7A4IPdeXPzKB7jasxIpftSUwBUpTXv/njnvugC8EUF6EfLKMNJhlZ00F2dlRSpmDLt0tTZ4E+ajqEK741QwJOcON0vga5N9/7NfC67tY+FS8ee1W9Xda4EPTG9P3cadqDsMx/4EoY47cDhArML7CUE2jfWZ6NdDYN9kaSD6pRHUum+1Pv5H+X2+07lQlfKDOMVaqJBY4hxbdSpm7yvZcg2pDo/h0yxFgp+MKlR7YZ9V6IhrG1rc9qS9J8P9214SnHlqRR07xPVSpmpItOImECmHDzMf3ZKBCwcuBwEQqFUtNN2",
+      "claro_base64": "eyJmIjoxLCJ1bGlkIjoiMDFNQTZWWFZIR0NGSk5SVlkxNDdBREdLUFMiLCJjaXJjdWxvSWQiOiJjaXJjdWxvLXBydWViYS1yZWxvaiIsImF1dG9yIjoicGVyc29uYS1wcnVlYmEiLCJkaXNwb3NpdGl2byI6InJlbG9qLXBydWViYSIsInRpcG8iOiJwcmVndW50YV9yZXNwb25kaWRhIiwic3VqZXRvIjoicm9uZGFfMjAyNjEyMTlfMTAwMCIsIm9jdXJyaWRvRW4iOjE3OTc2NzQ0MzAwMDAsInJlZ2lzdHJhZG9FbiI6MTc5NzY3NDQzMDAwNywicGF5bG9hZCI6IntcInJvbmRhXCI6XCJyb25kYV8yMDI2MTIxOV8xMDAwXCIsXCJ0aXBvXCI6XCJlc3RhZG9cIixcInJlc3B1ZXN0YVwiOlwiYmllblwiLFwidGllbXBvX21zXCI6NDIwMCxcIm9yaWdlblwiOlwicmVsb2pcIixcInByZWd1bnRhX2lkXCI6XCJwcmVndW50YS1wcnVlYmEtMVwifSIsImNvcnJpZ2VBIjpudWxsfSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA=",
+      "evento": {
+        "ulid": "01MA6VXVHGCFJNRVY147ADGKPS",
+        "circuloId": "circulo-prueba-reloj",
+        "autor": "persona-prueba",
+        "dispositivo": "reloj-prueba",
+        "tipo": "pregunta_respondida",
+        "sujeto": "ronda_20261219_1000",
+        "ocurridoEn": 1797674430000,
+        "registradoEn": 1797674430007,
+        "payload": "{\"ronda\":\"ronda_20261219_1000\",\"tipo\":\"estado\",\"respuesta\":\"bien\",\"tiempo_ms\":4200,\"origen\":\"reloj\",\"pregunta_id\":\"pregunta-prueba-1\"}",
+        "corrigeA": null
+      }
+    },
+    {
+      "descripcion": "ayuda_pedida (payload vacío)",
+      "ulid": "01MA6ZASW0QTX0369CFJNRVY14",
+      "version_clave": 1,
+      "remitente": "reloj-prueba",
+      "nonce": "YGFiY2RlZmdoaWpr",
+      "contenido": "iF6fgUyITZhor7hQpfvasEoovbXgE3xYv+9BsTAYL6Z9inO8wQbGg3nlVGRmVWhp5O2uf9iuegaeMWMyPiVEcuiknkNWvY6xkyoN7RWCPMoJpUXHBYTY/NDddRudLASyA6UZhwrn3imy4UXG6KZwPV7P1FtsVuaC/gIEmCTKEJzHOaZCzIXNaiUrZSfNBbRvZOah049MIVkkVRnrwmoiTvLO2bLajdUHTWPKRpQs9XHSLaD0yZiM3ObnzD+iVImE0CC1Rqx9FqQtyFNlFubuvfMEYhldtCUjqq+SlhbtEQyVFF7xVg9kogMYx1Eap69xEeHGFiiri1r+HXJemg0Xtq9gPL9DN/oRZgRj2sTzURk=",
+      "claro_base64": "eyJmIjoxLCJ1bGlkIjoiMDFNQTZaQVNXMFFUWDAzNjlDRkpOUlZZMTQiLCJjaXJjdWxvSWQiOiJjaXJjdWxvLXBydWViYS1yZWxvaiIsImF1dG9yIjoicGVyc29uYS1wcnVlYmEiLCJkaXNwb3NpdGl2byI6InJlbG9qLXBydWViYSIsInRpcG8iOiJheXVkYV9wZWRpZGEiLCJzdWpldG8iOm51bGwsIm9jdXJyaWRvRW4iOjE3OTc2NzgwMDAwMDAsInJlZ2lzdHJhZG9FbiI6MTc5NzY3ODAwMDAwNywicGF5bG9hZCI6Int9IiwiY29ycmlnZUEiOm51bGx9IA==",
+      "evento": {
+        "ulid": "01MA6ZASW0QTX0369CFJNRVY14",
+        "circuloId": "circulo-prueba-reloj",
+        "autor": "persona-prueba",
+        "dispositivo": "reloj-prueba",
+        "tipo": "ayuda_pedida",
+        "sujeto": null,
+        "ocurridoEn": 1797678000000,
+        "registradoEn": 1797678000007,
+        "payload": "{}",
+        "corrigeA": null
+      }
+    },
+    {
+      "descripcion": "ubicacion_registrada con batería",
+      "ulid": "01MA6ZAYR8258BEHMQTX0369CF",
+      "version_clave": 1,
+      "remitente": "reloj-prueba",
+      "nonce": "cHFyc3R1dnd4eXp7",
+      "contenido": "JIW+374jXUSQCNuwtx1QG32NmeA9k9hLKpPfDx39BTQxT1ohYE9Os4LnrA3CABRfnOv4nbByJE4ubo3W0zsNtPEdK7ySWmUDAesElShMW8x9NTQOz2veLHqTq+KLqmTtuRbhvsTqMfXi6pXZu21uue4OhijOX7oIH9mpJXptJegyR7i7rIbaSmWJP+UOh8+Be4z9NrTnNKkK5e8Uwo/KZQGVoOKwfaROgSEk1OK/wJJAk41mGL64AvT5UFjXBRGbH7Qwa1ua7P+JUw/DgLexSXomZwq+gub1F+yo/jxHhd3XzUpg3msiE7oCk3sIgS64KUDIDfn/QrsdDilF3xeNj99uNPB2Ct5FJ3vtXVPbUe2OtY/XKC6Qt7uIbpqW3jf6l+SMPvtM81w4pt1SOquV844wDIoNAEcKSDm0n7ceuqsah7TCHxUrg8jMwFUa/PaTPeRxlDkpCgXd/PW3mWb6815xNv6Jqua8EflrMQ0aiOyaOQdzQLcZTV1ShpYmYw8NMiUt26FoaNRd+1RdKzZDO40St0tviGolGEYJY+HPLVawQvt4mZWDkiN4RVyv+Q/Xtyy6ppUSjqfQP1FTMVp3MLL3AuuWDloW9Qtu9Xl8xLEohHlU+LMlQJqkXl/woVjnG7ORf5UMyJ10xk1wcoTOE4DZS5+cN3uciE2ZE19/LYYm2q5FNAEgG2XlQc72q5Ho",
+      "claro_base64": "eyJmIjoxLCJ1bGlkIjoiMDFNQTZaQVlSODI1OEJFSE1RVFgwMzY5Q0YiLCJjaXJjdWxvSWQiOiJjaXJjdWxvLXBydWViYS1yZWxvaiIsImF1dG9yIjoicGVyc29uYS1wcnVlYmEiLCJkaXNwb3NpdGl2byI6InJlbG9qLXBydWViYSIsInRpcG8iOiJ1YmljYWNpb25fcmVnaXN0cmFkYSIsInN1amV0byI6InBlcnNvbmEtcHJ1ZWJhIiwib2N1cnJpZG9FbiI6MTc5NzY3ODAwNTAwMCwicmVnaXN0cmFkb0VuIjoxNzk3Njc4MDA1MDA3LCJwYXlsb2FkIjoie1wibGF0XCI6NDAuMCxcImxvblwiOi0zLjY1NDMyMSxcInByZWNpc2lvblwiOjEyLjUsXCJiYXRlcmlhXCI6NTcsXCJvcmlnZW5cIjpcImF5dWRhXCJ9IiwiY29ycmlnZUEiOm51bGx9ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA=",
+      "evento": {
+        "ulid": "01MA6ZAYR8258BEHMQTX0369CF",
+        "circuloId": "circulo-prueba-reloj",
+        "autor": "persona-prueba",
+        "dispositivo": "reloj-prueba",
+        "tipo": "ubicacion_registrada",
+        "sujeto": "persona-prueba",
+        "ocurridoEn": 1797678005000,
+        "registradoEn": 1797678005007,
+        "payload": "{\"lat\":40.0,\"lon\":-3.654321,\"precision\":12.5,\"bateria\":57,\"origen\":\"ayuda\"}",
+        "corrigeA": null
+      }
+    },
+    {
+      "descripcion": "aviso_enviado",
+      "ulid": "01MA6ZB3MGDGKPSWZ258BEHMQT",
+      "version_clave": 1,
+      "remitente": "reloj-prueba",
+      "nonce": "gIGCg4SFhoeIiYqL",
+      "contenido": "qD5Z4sgFIPl+BJ3bkkKPfTRAWwZvHzYSyyYOxdkU6nBZRCRCVjqtYPkJRr6J2DLYzP/SYFl8XrC8nRgN6v/krGhPzdfg/fMJL8eLw+1DKRiSxkNaVVE/CaIhg0fQz/Z5i7mOPHsRmDqH6Bj2aLbApV0hf6+pYyreSTRbF50cwntLHVl+vMhejIFQsoGVCxvJvf5Quei9GHItL0337AuuWgus20cgdz1rMXVZySPYr3cDTUkkLO2uYraKMfgGGdp+HHBhow0ZsNTQJ1rGBIOHAtXmEr5lqxIN76LP2fppQEWItuBu5ZHsRGRfZ3vpY//0aAnmUgG6Ny9FugzKr5kEIlta8rBHsuOREFvPzzwiiuACFOIVFq7SCZJnlacj7tQaK8uyxLOUKWzMtDT6RfLdPd3uK1f9lqmYSSjYWlRRXQ9QCDrIps65vML4zJMHiuSCxSydHZOsLWuWHmvsIeQ9mtcsB3oGKKjtS/5w1oDSh0lhLwnT/sJm7ciHrhY/FbvDRfwE46pkDTnWtw0C/vZxZDtayZWuDYdoJ+xYlYR5o13IKigDztamYs62yut/i46o+2KDTxKs91ixQ+6CWTp47jevrUz3vU6u3EDJhFzV0drnurfRll50RGM46vUHLhLA2s3Go5expCrOsSMXNLMGcAk7Wcy+J0v66Zgf9KvQkMVpyutyrt+1UUlaYGve2U7T",
+      "claro_base64": "eyJmIjoxLCJ1bGlkIjoiMDFNQTZaQjNNR0RHS1BTV1oyNThCRUhNUVQiLCJjaXJjdWxvSWQiOiJjaXJjdWxvLXBydWViYS1yZWxvaiIsImF1dG9yIjoicGVyc29uYS1wcnVlYmEiLCJkaXNwb3NpdGl2byI6InJlbG9qLXBydWViYSIsInRpcG8iOiJhdmlzb19lbnZpYWRvIiwic3VqZXRvIjoicGF1dGEtcHJ1ZWJhLTFfMjAyNjEyMTlfMDkwMCIsIm9jdXJyaWRvRW4iOjE3OTc2NzgwMTAwMDAsInJlZ2lzdHJhZG9FbiI6MTc5NzY3ODAxMDAwNywicGF5bG9hZCI6IntcInRpcG9cIjpcInRvbWFfc2luX2NvbmZpcm1hclwiLFwibWllbWJyb0lkXCI6XCJmYW1pbGlhci1wcnVlYmEtMVwiLFwiY2FuYWxcIjpcIm50ZnlcIixcInJlc3VsdGFkb1wiOlwiZW52aWFkb1wiLFwiZXNjYWxvblwiOjF9IiwiY29ycmlnZUEiOm51bGx9ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA=",
+      "evento": {
+        "ulid": "01MA6ZB3MGDGKPSWZ258BEHMQT",
+        "circuloId": "circulo-prueba-reloj",
+        "autor": "persona-prueba",
+        "dispositivo": "reloj-prueba",
+        "tipo": "aviso_enviado",
+        "sujeto": "pauta-prueba-1_20261219_0900",
+        "ocurridoEn": 1797678010000,
+        "registradoEn": 1797678010007,
+        "payload": "{\"tipo\":\"toma_sin_confirmar\",\"miembroId\":\"familiar-prueba-1\",\"canal\":\"ntfy\",\"resultado\":\"enviado\",\"escalon\":1}",
+        "corrigeA": null
+      }
+    }
+  ],
+  "rest": {
+    "url": "https://ejemplo.supabase.co",
+    "clave_anon": "clave-anon-de-prueba",
+    "remitente": "reloj-prueba",
+    "peticiones": [
+      {
+        "metodo": "POST",
+        "url": "https://ejemplo.supabase.co/rest/v1/sobres?on_conflict=ulid&columns=%22ulid%22%2C%22circulo_token%22%2C%22remitente%22%2C%22version_clave%22%2C%22nonce%22%2C%22contenido%22",
+        "ruta": "/rest/v1/sobres",
+        "consulta": {
+          "on_conflict": "ulid",
+          "columns": "\"ulid\",\"circulo_token\",\"remitente\",\"version_clave\",\"nonce\",\"contenido\""
+        },
+        "cabeceras": {
+          "apikey": "clave-anon-de-prueba",
+          "Authorization": "Bearer clave-anon-de-prueba",
+          "x-circulo-token": "0d58857b00a0ae1464ef8ec34ef38d701e79ee27fc182f59f4a8dbaa31f3b6c7",
+          "Prefer": "resolution=ignore-duplicates",
+          "Content-Type": "application/json",
+          "Content-Profile": "public"
+        },
+        "cuerpo": [
+          {
+            "ulid": "01KQ0000000000000000000000",
+            "circulo_token": "0d58857b00a0ae1464ef8ec34ef38d701e79ee27fc182f59f4a8dbaa31f3b6c7",
+            "remitente": "reloj-prueba",
+            "version_clave": 1,
+            "nonce": "kJGSk5SVlpeYmZqb",
+            "contenido": "AAECAwQFBgcICQoLDA0ODxAREhM="
+          }
+        ]
+      },
+      {
+        "metodo": "GET",
+        "url": "https://ejemplo.supabase.co/rest/v1/sobres?select=ulid&circulo_token=eq.0d58857b00a0ae1464ef8ec34ef38d701e79ee27fc182f59f4a8dbaa31f3b6c7&ulid=in.%28%2201KQ0000000000000000000000%22%29",
+        "ruta": "/rest/v1/sobres",
+        "consulta": {
+          "select": "ulid",
+          "circulo_token": "eq.0d58857b00a0ae1464ef8ec34ef38d701e79ee27fc182f59f4a8dbaa31f3b6c7",
+          "ulid": "in.(\"01KQ0000000000000000000000\")"
+        },
+        "cabeceras": {
+          "apikey": "clave-anon-de-prueba",
+          "Authorization": "Bearer clave-anon-de-prueba",
+          "x-circulo-token": "0d58857b00a0ae1464ef8ec34ef38d701e79ee27fc182f59f4a8dbaa31f3b6c7",
+          "Accept-Profile": "public"
+        },
+        "cuerpo": null
+      },
+      {
+        "metodo": "GET",
+        "url": "https://ejemplo.supabase.co/rest/v1/sobres?select=id%2Culid%2Cremitente%2Cversion_clave%2Cnonce%2Ccontenido&circulo_token=eq.0d58857b00a0ae1464ef8ec34ef38d701e79ee27fc182f59f4a8dbaa31f3b6c7&id=gt.41&order=id.asc.nullslast&limit=100",
+        "ruta": "/rest/v1/sobres",
+        "consulta": {
+          "select": "id,ulid,remitente,version_clave,nonce,contenido",
+          "circulo_token": "eq.0d58857b00a0ae1464ef8ec34ef38d701e79ee27fc182f59f4a8dbaa31f3b6c7",
+          "id": "gt.41",
+          "order": "id.asc.nullslast",
+          "limit": "100"
+        },
+        "cabeceras": {
+          "apikey": "clave-anon-de-prueba",
+          "Authorization": "Bearer clave-anon-de-prueba",
+          "x-circulo-token": "0d58857b00a0ae1464ef8ec34ef38d701e79ee27fc182f59f4a8dbaa31f3b6c7",
+          "Accept-Profile": "public"
+        },
+        "cuerpo": null
+      }
+    ]
+  }
+}
