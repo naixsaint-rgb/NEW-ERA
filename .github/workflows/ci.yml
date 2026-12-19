@@ -116,6 +116,10 @@ jobs:
       - name: Compilar iOS sin firmar
         working-directory: app
         run: |
+          # El proyecto usa CocoaPods (el Podfile limita los permisos de
+          # permission_handler); esta versión de Flutter usaría Swift Package
+          # Manager por defecto y el proyecto no está migrado.
+          flutter config --no-enable-swift-package-manager
           flutter pub get
           flutter build ios --debug --no-codesign
 
