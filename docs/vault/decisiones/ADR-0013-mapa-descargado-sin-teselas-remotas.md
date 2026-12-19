@@ -39,3 +39,11 @@ mueve, y ese servidor ve qué calles se miran. La regla del proyecto es que nada
 - Riesgos: `vector_map_tiles` es una beta; rendimiento y memoria con archivos de 1 a 2 GB en el iPhone 12 mini.
 - Pendiente del promotor: lanzar una vez el flujo «Mapas» en GitHub Actions. Tras la primera ejecución,
   rellenar `PMTILES_SHA256` en el flujo con el valor que imprime.
+
+## NACHO · Primera ejecución del flujo (19/12/2026)
+- El flujo no aparecía en Actions porque los flujos manuales solo se ofrecen desde `main`. Con permiso del
+  promotor se copió `mapas.yml` a `main` (solo ese archivo) y se lanzó desde la sesión.
+- Ejecución 50488480233, correcta en unos 5 minutos, con el build de Protomaps del 19/12/2026. Las 19
+  comunidades salieron a zoom 15, sin tener que bajarlo, y están en la Release `mapas` con `indice.json`.
+- Tamaños: de 1,5 MB (Ceuta) a 672 MB (Castilla y León); Madrid 127 MB, Andalucía 367 MB, Cataluña 401 MB.
+- Sigue sin verificar en un móvil real: la descarga, los rótulos con datos reales y el rendimiento con 300–700 MB.
