@@ -93,6 +93,32 @@ jobs:
           force_orphan: true
           commit_message: "demo web ${{ github.sha }}"
 
+  # Compila la app de iPhone sin firmar en un Mac de GitHub (gratis en
+  # repositorios públicos). No hace falta cuenta de Apple para compilar: solo
+  # para instalar en un iPhone. AlarmKit necesita el SDK de iOS 26.1 o posterior.
+  ios:
+    needs: pruebas
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+      - name: Elegir el Xcode más reciente
+        run: |
+          XC=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)
+          echo "Xcode elegido: $XC"
+          sudo xcode-select -s "$XC"
+          xcodebuild -version
+          xcodebuild -showsdks | grep -i iphoneos
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.47.x
+          cache: true
+      - name: Compilar iOS sin firmar
+        working-directory: app
+        run: |
+          flutter pub get
+          flutter build ios --debug --no-codesign
+
   apk:
     needs: pruebas
     runs-on: ubuntu-latest
