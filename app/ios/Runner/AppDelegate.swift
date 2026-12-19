@@ -19,5 +19,9 @@ import UserNotifications
     if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "AlarmasCanal") {
       AlarmasCanal.register(with: registrar)
     }
+    // Clave y cartero para el Apple Watch de la persona (WatchConnectivity).
+    if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "RelojCanal") {
+      RelojCanal.register(with: registrar)
+    }
   }
 }

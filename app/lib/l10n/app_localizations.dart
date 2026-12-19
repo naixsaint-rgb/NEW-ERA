@@ -4797,6 +4797,12 @@ abstract class AppLocalizations {
   /// **'Salió de la zona segura'**
   String get envioMotivoFueraZona;
 
+  /// No description provided for @envioMotivoBateriaReloj.
+  ///
+  /// In es, this message translates to:
+  /// **'Al reloj le queda poca batería'**
+  String get envioMotivoBateriaReloj;
+
   /// No description provided for @ubicHoyApagada.
   ///
   /// In es, this message translates to:

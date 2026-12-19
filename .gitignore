@@ -47,3 +47,10 @@ node_modules/
 
 # Worktrees temporales de los agentes
 .claude/worktrees/
+
+# Reloj (watchOS): el proyecto de Xcode y su Info.plist los genera XcodeGen
+# desde watch/project.yml
+watch/NewEraReloj.xcodeproj/
+watch/NewEraReloj/Info.plist
+watch/NewEraNucleo/.build/
+watch/NewEraNucleo/.swiftpm/

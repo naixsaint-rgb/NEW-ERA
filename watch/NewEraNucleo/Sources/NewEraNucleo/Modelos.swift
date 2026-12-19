@@ -60,7 +60,7 @@ public struct Ficha: Sendable, Equatable {
 }
 
 /// Fila `medicamento` (`FilasFicha.medicamento`).
-public struct FichaMedicamento: Sendable, Equatable {
+public struct FichaMedicamento: Sendable, Equatable, Codable {
     public let id: String
     public let personaId: String
     public let nombre: String
@@ -99,7 +99,7 @@ public struct FichaMedicamento: Sendable, Equatable {
 
 /// Fila `pauta` (una versión de pauta, `FilasFicha.pauta`). Las pautas no se
 /// editan: cada cambio es una versión nueva con el mismo `pautaId`.
-public struct FichaPauta: Sendable, Equatable {
+public struct FichaPauta: Sendable, Equatable, Codable {
     public let id: String
     public let pautaId: String
     public let version: Int64

@@ -22,7 +22,7 @@ let package = Package(
         .testTarget(
             name: "NewEraNucleoTests",
             dependencies: ["NewEraNucleo"],
-            resources: [.copy("vectores.json")]
+            resources: [.copy("vectores.json"), .copy("horarios.json")]
         ),
     ]
 )

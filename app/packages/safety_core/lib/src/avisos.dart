@@ -5,7 +5,7 @@ import 'escalado.dart';
 
 /// Por qué se avisa. [prioridad] es la del canal (1 a 5): 5 para lo urgente
 /// (toma sin confirmar, ayuda pedida, «mal», fuera de la zona segura); 4
-/// para el resto.
+/// para el resto (también la batería baja del reloj).
 enum MotivoAviso {
   /// Una toma sigue sin confirmar a los 5 (familiar 1) o 10 minutos
   /// (familiar 2).
@@ -26,7 +26,11 @@ enum MotivoAviso {
 
   /// Ubicación: salió de la zona segura (uno por salida; el origen es la
   /// lectura que abrió la salida).
-  fueraDeZona('fuera_de_zona', 5);
+  fueraDeZona('fuera_de_zona', 5),
+
+  /// La batería del reloj de la persona bajó del 15 % (lo avisa el propio
+  /// reloj, una vez por descarga; el origen es un ulid de esa descarga).
+  bateriaBaja('bateria_baja', 4);
 
   const MotivoAviso(this.nombre, this.prioridad);
 

@@ -6,7 +6,7 @@ import Foundation
 ///
 /// `payload` es TEXTO: el JSON del payload ya codificado (en la base de la
 /// app es una columna de texto). Para leerlo, `payloadJSON`.
-public struct Evento: Sendable, Equatable {
+public struct Evento: Sendable, Equatable, Codable {
     public let ulid: String
     public let circuloId: String
     public let autor: String

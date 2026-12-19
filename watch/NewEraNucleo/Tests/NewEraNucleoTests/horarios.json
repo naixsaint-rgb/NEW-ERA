@@ -1,0 +1,896 @@
+{
+  "zonas": [
+    {
+      "zona": "Europe/Madrid",
+      "anio": 2026,
+      "mes": 12,
+      "dia": 19,
+      "hora": 9,
+      "minuto": 0,
+      "utc": 1797667200000
+    },
+    {
+      "zona": "Europe/Madrid",
+      "anio": 2026,
+      "mes": 3,
+      "dia": 29,
+      "hora": 2,
+      "minuto": 30,
+      "utc": 1774746000000
+    },
+    {
+      "zona": "Europe/Madrid",
+      "anio": 2026,
+      "mes": 10,
+      "dia": 25,
+      "hora": 2,
+      "minuto": 30,
+      "utc": 1792888200000
+    },
+    {
+      "zona": "Europe/Madrid",
+      "anio": 2026,
+      "mes": 7,
+      "dia": 1,
+      "hora": 0,
+      "minuto": 0,
+      "utc": 1782856800000
+    },
+    {
+      "zona": "Atlantic/Canary",
+      "anio": 2026,
+      "mes": 3,
+      "dia": 29,
+      "hora": 1,
+      "minuto": 30,
+      "utc": 1774746000000
+    },
+    {
+      "zona": "America/New_York",
+      "anio": 2026,
+      "mes": 11,
+      "dia": 1,
+      "hora": 1,
+      "minuto": 30,
+      "utc": 1793511000000
+    },
+    {
+      "zona": "Australia/Sydney",
+      "anio": 2026,
+      "mes": 10,
+      "dia": 4,
+      "hora": 2,
+      "minuto": 15,
+      "utc": 1791043200000
+    },
+    {
+      "zona": "UTC",
+      "anio": 2028,
+      "mes": 2,
+      "dia": 29,
+      "hora": 23,
+      "minuto": 59,
+      "utc": 1835481540000
+    }
+  ],
+  "fechas": [
+    {
+      "zona": "Europe/Madrid",
+      "utc": 1798759800000,
+      "anio": 2027,
+      "mes": 1,
+      "dia": 1
+    },
+    {
+      "zona": "Europe/Madrid",
+      "utc": 1782856740000,
+      "anio": 2026,
+      "mes": 6,
+      "dia": 30
+    },
+    {
+      "zona": "America/New_York",
+      "utc": 1798772400000,
+      "anio": 2026,
+      "mes": 12,
+      "dia": 31
+    },
+    {
+      "zona": "Australia/Sydney",
+      "utc": 1797688800000,
+      "anio": 2026,
+      "mes": 12,
+      "dia": 20
+    }
+  ],
+  "pautas": [
+    {
+      "id": "v-a1",
+      "pauta_id": "pauta-a",
+      "version": 1,
+      "medicamento_id": "med-prueba",
+      "persona_id": "persona-prueba",
+      "dosis": "1",
+      "horas": "[\"09:00\",\"21:00\"]",
+      "dias_semana": 127,
+      "compartimento": null,
+      "voz_id": null,
+      "comprobacion": "video",
+      "segundos_video": 10,
+      "zona_horaria": "Europe/Madrid",
+      "vigente_desde": 1772323200000,
+      "activa": true,
+      "motivo": null,
+      "creada_por": "familiar-prueba-1",
+      "creada_en": 1772323200000
+    },
+    {
+      "id": "v-a2",
+      "pauta_id": "pauta-a",
+      "version": 2,
+      "medicamento_id": "med-prueba",
+      "persona_id": "persona-prueba",
+      "dosis": "1",
+      "horas": "[\"08:30\",\"14:00\",\"21:00\"]",
+      "dias_semana": 127,
+      "compartimento": null,
+      "voz_id": null,
+      "comprobacion": "video",
+      "segundos_video": 10,
+      "zona_horaria": "Europe/Madrid",
+      "vigente_desde": 1774699200000,
+      "activa": true,
+      "motivo": null,
+      "creada_por": "familiar-prueba-1",
+      "creada_en": 1774699200000
+    },
+    {
+      "id": "v-b1",
+      "pauta_id": "pauta-b",
+      "version": 1,
+      "medicamento_id": "med-prueba",
+      "persona_id": "persona-prueba",
+      "dosis": "1",
+      "horas": "[\"02:30\"]",
+      "dias_semana": 65,
+      "compartimento": null,
+      "voz_id": null,
+      "comprobacion": "video",
+      "segundos_video": 10,
+      "zona_horaria": "Europe/Madrid",
+      "vigente_desde": 1767225600000,
+      "activa": true,
+      "motivo": null,
+      "creada_por": "familiar-prueba-1",
+      "creada_en": 1767225600000
+    },
+    {
+      "id": "v-c1",
+      "pauta_id": "pauta-c",
+      "version": 1,
+      "medicamento_id": "med-prueba",
+      "persona_id": "persona-prueba",
+      "dosis": "1",
+      "horas": "[\"10:00\"]",
+      "dias_semana": 127,
+      "compartimento": null,
+      "voz_id": null,
+      "comprobacion": "video",
+      "segundos_video": 10,
+      "zona_horaria": "Europe/Madrid",
+      "vigente_desde": 1767225600000,
+      "activa": false,
+      "motivo": null,
+      "creada_por": "familiar-prueba-1",
+      "creada_en": 1767225600000
+    }
+  ],
+  "tomas": [
+    {
+      "desde": 1774569600000,
+      "hasta": 1774828800000,
+      "tomas": [
+        {
+          "id": "pauta-a_20260327_0900",
+          "pautaVersionId": "v-a1",
+          "previstaPara": 1774598400000,
+          "fechaLocal": "2026-03-27",
+          "horaLocal": "09:00"
+        },
+        {
+          "id": "pauta-a_20260327_2100",
+          "pautaVersionId": "v-a1",
+          "previstaPara": 1774641600000,
+          "fechaLocal": "2026-03-27",
+          "horaLocal": "21:00"
+        },
+        {
+          "id": "pauta-a_20260328_0900",
+          "pautaVersionId": "v-a1",
+          "previstaPara": 1774684800000,
+          "fechaLocal": "2026-03-28",
+          "horaLocal": "09:00"
+        },
+        {
+          "id": "pauta-a_20260328_1400",
+          "pautaVersionId": "v-a2",
+          "previstaPara": 1774702800000,
+          "fechaLocal": "2026-03-28",
+          "horaLocal": "14:00"
+        },
+        {
+          "id": "pauta-a_20260328_2100",
+          "pautaVersionId": "v-a2",
+          "previstaPara": 1774728000000,
+          "fechaLocal": "2026-03-28",
+          "horaLocal": "21:00"
+        },
+        {
+          "id": "pauta-b_20260329_0230",
+          "pautaVersionId": "v-b1",
+          "previstaPara": 1774746000000,
+          "fechaLocal": "2026-03-29",
+          "horaLocal": "02:30"
+        },
+        {
+          "id": "pauta-a_20260329_0830",
+          "pautaVersionId": "v-a2",
+          "previstaPara": 1774765800000,
+          "fechaLocal": "2026-03-29",
+          "horaLocal": "08:30"
+        },
+        {
+          "id": "pauta-a_20260329_1400",
+          "pautaVersionId": "v-a2",
+          "previstaPara": 1774785600000,
+          "fechaLocal": "2026-03-29",
+          "horaLocal": "14:00"
+        },
+        {
+          "id": "pauta-a_20260329_2100",
+          "pautaVersionId": "v-a2",
+          "previstaPara": 1774810800000,
+          "fechaLocal": "2026-03-29",
+          "horaLocal": "21:00"
+        }
+      ]
+    },
+    {
+      "desde": 1792800000000,
+      "hasta": 1793016000000,
+      "tomas": [
+        {
+          "id": "pauta-a_20261024_0830",
+          "pautaVersionId": "v-a2",
+          "previstaPara": 1792823400000,
+          "fechaLocal": "2026-10-24",
+          "horaLocal": "08:30"
+        },
+        {
+          "id": "pauta-a_20261024_1400",
+          "pautaVersionId": "v-a2",
+          "previstaPara": 1792843200000,
+          "fechaLocal": "2026-10-24",
+          "horaLocal": "14:00"
+        },
+        {
+          "id": "pauta-a_20261024_2100",
+          "pautaVersionId": "v-a2",
+          "previstaPara": 1792868400000,
+          "fechaLocal": "2026-10-24",
+          "horaLocal": "21:00"
+        },
+        {
+          "id": "pauta-b_20261025_0230",
+          "pautaVersionId": "v-b1",
+          "previstaPara": 1792888200000,
+          "fechaLocal": "2026-10-25",
+          "horaLocal": "02:30"
+        },
+        {
+          "id": "pauta-a_20261025_0830",
+          "pautaVersionId": "v-a2",
+          "previstaPara": 1792913400000,
+          "fechaLocal": "2026-10-25",
+          "horaLocal": "08:30"
+        },
+        {
+          "id": "pauta-a_20261025_1400",
+          "pautaVersionId": "v-a2",
+          "previstaPara": 1792933200000,
+          "fechaLocal": "2026-10-25",
+          "horaLocal": "14:00"
+        },
+        {
+          "id": "pauta-a_20261025_2100",
+          "pautaVersionId": "v-a2",
+          "previstaPara": 1792958400000,
+          "fechaLocal": "2026-10-25",
+          "horaLocal": "21:00"
+        },
+        {
+          "id": "pauta-b_20261026_0230",
+          "pautaVersionId": "v-b1",
+          "previstaPara": 1792978200000,
+          "fechaLocal": "2026-10-26",
+          "horaLocal": "02:30"
+        },
+        {
+          "id": "pauta-a_20261026_0830",
+          "pautaVersionId": "v-a2",
+          "previstaPara": 1792999800000,
+          "fechaLocal": "2026-10-26",
+          "horaLocal": "08:30"
+        }
+      ]
+    },
+    {
+      "desde": 1797667200000,
+      "hasta": 1797840000000,
+      "tomas": [
+        {
+          "id": "pauta-a_20261219_1400",
+          "pautaVersionId": "v-a2",
+          "previstaPara": 1797685200000,
+          "fechaLocal": "2026-12-19",
+          "horaLocal": "14:00"
+        },
+        {
+          "id": "pauta-a_20261219_2100",
+          "pautaVersionId": "v-a2",
+          "previstaPara": 1797710400000,
+          "fechaLocal": "2026-12-19",
+          "horaLocal": "21:00"
+        },
+        {
+          "id": "pauta-b_20261220_0230",
+          "pautaVersionId": "v-b1",
+          "previstaPara": 1797730200000,
+          "fechaLocal": "2026-12-20",
+          "horaLocal": "02:30"
+        },
+        {
+          "id": "pauta-a_20261220_0830",
+          "pautaVersionId": "v-a2",
+          "previstaPara": 1797751800000,
+          "fechaLocal": "2026-12-20",
+          "horaLocal": "08:30"
+        },
+        {
+          "id": "pauta-a_20261220_1400",
+          "pautaVersionId": "v-a2",
+          "previstaPara": 1797771600000,
+          "fechaLocal": "2026-12-20",
+          "horaLocal": "14:00"
+        },
+        {
+          "id": "pauta-a_20261220_2100",
+          "pautaVersionId": "v-a2",
+          "previstaPara": 1797796800000,
+          "fechaLocal": "2026-12-20",
+          "horaLocal": "21:00"
+        },
+        {
+          "id": "pauta-b_20261221_0230",
+          "pautaVersionId": "v-b1",
+          "previstaPara": 1797816600000,
+          "fechaLocal": "2026-12-21",
+          "horaLocal": "02:30"
+        },
+        {
+          "id": "pauta-a_20261221_0830",
+          "pautaVersionId": "v-a2",
+          "previstaPara": 1797838200000,
+          "fechaLocal": "2026-12-21",
+          "horaLocal": "08:30"
+        }
+      ]
+    }
+  ],
+  "rondas": [
+    {
+      "ajustes": {
+        "activado": true,
+        "desde_hora": 9,
+        "hasta_hora": 21,
+        "cada_horas": 1,
+        "activo_desde": null,
+        "modificado_en": 0
+      },
+      "zona": "Europe/Madrid",
+      "desde": 1797663600000,
+      "hasta": 1797807600000,
+      "tomas": [
+        1797671100000,
+        1797672000000
+      ],
+      "rondas": [
+        {
+          "id": "ronda_20261219_0900",
+          "fechaLocal": "2026-12-19",
+          "horaLocal": "09:00",
+          "enPunto": 1797667200000,
+          "hora": 1797667200000
+        },
+        {
+          "id": "ronda_20261219_1000",
+          "fechaLocal": "2026-12-19",
+          "horaLocal": "10:00",
+          "enPunto": 1797670800000,
+          "hora": 1797673500000
+        },
+        {
+          "id": "ronda_20261219_1100",
+          "fechaLocal": "2026-12-19",
+          "horaLocal": "11:00",
+          "enPunto": 1797674400000,
+          "hora": 1797674400000
+        },
+        {
+          "id": "ronda_20261219_1200",
+          "fechaLocal": "2026-12-19",
+          "horaLocal": "12:00",
+          "enPunto": 1797678000000,
+          "hora": 1797678000000
+        },
+        {
+          "id": "ronda_20261219_1300",
+          "fechaLocal": "2026-12-19",
+          "horaLocal": "13:00",
+          "enPunto": 1797681600000,
+          "hora": 1797681600000
+        },
+        {
+          "id": "ronda_20261219_1400",
+          "fechaLocal": "2026-12-19",
+          "horaLocal": "14:00",
+          "enPunto": 1797685200000,
+          "hora": 1797685200000
+        },
+        {
+          "id": "ronda_20261219_1500",
+          "fechaLocal": "2026-12-19",
+          "horaLocal": "15:00",
+          "enPunto": 1797688800000,
+          "hora": 1797688800000
+        },
+        {
+          "id": "ronda_20261219_1600",
+          "fechaLocal": "2026-12-19",
+          "horaLocal": "16:00",
+          "enPunto": 1797692400000,
+          "hora": 1797692400000
+        },
+        {
+          "id": "ronda_20261219_1700",
+          "fechaLocal": "2026-12-19",
+          "horaLocal": "17:00",
+          "enPunto": 1797696000000,
+          "hora": 1797696000000
+        },
+        {
+          "id": "ronda_20261219_1800",
+          "fechaLocal": "2026-12-19",
+          "horaLocal": "18:00",
+          "enPunto": 1797699600000,
+          "hora": 1797699600000
+        },
+        {
+          "id": "ronda_20261219_1900",
+          "fechaLocal": "2026-12-19",
+          "horaLocal": "19:00",
+          "enPunto": 1797703200000,
+          "hora": 1797703200000
+        },
+        {
+          "id": "ronda_20261219_2000",
+          "fechaLocal": "2026-12-19",
+          "horaLocal": "20:00",
+          "enPunto": 1797706800000,
+          "hora": 1797706800000
+        },
+        {
+          "id": "ronda_20261219_2100",
+          "fechaLocal": "2026-12-19",
+          "horaLocal": "21:00",
+          "enPunto": 1797710400000,
+          "hora": 1797710400000
+        },
+        {
+          "id": "ronda_20261220_0900",
+          "fechaLocal": "2026-12-20",
+          "horaLocal": "09:00",
+          "enPunto": 1797753600000,
+          "hora": 1797753600000
+        },
+        {
+          "id": "ronda_20261220_1000",
+          "fechaLocal": "2026-12-20",
+          "horaLocal": "10:00",
+          "enPunto": 1797757200000,
+          "hora": 1797757200000
+        },
+        {
+          "id": "ronda_20261220_1100",
+          "fechaLocal": "2026-12-20",
+          "horaLocal": "11:00",
+          "enPunto": 1797760800000,
+          "hora": 1797760800000
+        },
+        {
+          "id": "ronda_20261220_1200",
+          "fechaLocal": "2026-12-20",
+          "horaLocal": "12:00",
+          "enPunto": 1797764400000,
+          "hora": 1797764400000
+        },
+        {
+          "id": "ronda_20261220_1300",
+          "fechaLocal": "2026-12-20",
+          "horaLocal": "13:00",
+          "enPunto": 1797768000000,
+          "hora": 1797768000000
+        },
+        {
+          "id": "ronda_20261220_1400",
+          "fechaLocal": "2026-12-20",
+          "horaLocal": "14:00",
+          "enPunto": 1797771600000,
+          "hora": 1797771600000
+        },
+        {
+          "id": "ronda_20261220_1500",
+          "fechaLocal": "2026-12-20",
+          "horaLocal": "15:00",
+          "enPunto": 1797775200000,
+          "hora": 1797775200000
+        },
+        {
+          "id": "ronda_20261220_1600",
+          "fechaLocal": "2026-12-20",
+          "horaLocal": "16:00",
+          "enPunto": 1797778800000,
+          "hora": 1797778800000
+        },
+        {
+          "id": "ronda_20261220_1700",
+          "fechaLocal": "2026-12-20",
+          "horaLocal": "17:00",
+          "enPunto": 1797782400000,
+          "hora": 1797782400000
+        },
+        {
+          "id": "ronda_20261220_1800",
+          "fechaLocal": "2026-12-20",
+          "horaLocal": "18:00",
+          "enPunto": 1797786000000,
+          "hora": 1797786000000
+        },
+        {
+          "id": "ronda_20261220_1900",
+          "fechaLocal": "2026-12-20",
+          "horaLocal": "19:00",
+          "enPunto": 1797789600000,
+          "hora": 1797789600000
+        },
+        {
+          "id": "ronda_20261220_2000",
+          "fechaLocal": "2026-12-20",
+          "horaLocal": "20:00",
+          "enPunto": 1797793200000,
+          "hora": 1797793200000
+        },
+        {
+          "id": "ronda_20261220_2100",
+          "fechaLocal": "2026-12-20",
+          "horaLocal": "21:00",
+          "enPunto": 1797796800000,
+          "hora": 1797796800000
+        }
+      ]
+    },
+    {
+      "ajustes": {
+        "activado": true,
+        "desde_hora": 10,
+        "hasta_hora": 20,
+        "cada_horas": 3,
+        "activo_desde": 1774774800000,
+        "modificado_en": 0
+      },
+      "zona": "Europe/Madrid",
+      "desde": 1774656000000,
+      "hasta": 1774915200000,
+      "tomas": [
+        1774893000000
+      ],
+      "rondas": [
+        {
+          "id": "ronda_20260329_1300",
+          "fechaLocal": "2026-03-29",
+          "horaLocal": "13:00",
+          "enPunto": 1774782000000,
+          "hora": 1774782000000
+        },
+        {
+          "id": "ronda_20260329_1600",
+          "fechaLocal": "2026-03-29",
+          "horaLocal": "16:00",
+          "enPunto": 1774792800000,
+          "hora": 1774792800000
+        },
+        {
+          "id": "ronda_20260329_1900",
+          "fechaLocal": "2026-03-29",
+          "horaLocal": "19:00",
+          "enPunto": 1774803600000,
+          "hora": 1774803600000
+        },
+        {
+          "id": "ronda_20260330_1000",
+          "fechaLocal": "2026-03-30",
+          "horaLocal": "10:00",
+          "enPunto": 1774857600000,
+          "hora": 1774857600000
+        },
+        {
+          "id": "ronda_20260330_1300",
+          "fechaLocal": "2026-03-30",
+          "horaLocal": "13:00",
+          "enPunto": 1774868400000,
+          "hora": 1774868400000
+        },
+        {
+          "id": "ronda_20260330_1600",
+          "fechaLocal": "2026-03-30",
+          "horaLocal": "16:00",
+          "enPunto": 1774879200000,
+          "hora": 1774879200000
+        },
+        {
+          "id": "ronda_20260330_1900",
+          "fechaLocal": "2026-03-30",
+          "horaLocal": "19:00",
+          "enPunto": 1774890000000,
+          "hora": 1774890000000
+        }
+      ]
+    },
+    {
+      "ajustes": {
+        "activado": true,
+        "desde_hora": 8,
+        "hasta_hora": 22,
+        "cada_horas": 2,
+        "activo_desde": null,
+        "modificado_en": 0
+      },
+      "zona": "Europe/Madrid",
+      "desde": 1792872000000,
+      "hasta": 1792972800000,
+      "tomas": [
+        1792961700000
+      ],
+      "rondas": [
+        {
+          "id": "ronda_20261024_2200",
+          "fechaLocal": "2026-10-24",
+          "horaLocal": "22:00",
+          "enPunto": 1792872000000,
+          "hora": 1792872000000
+        },
+        {
+          "id": "ronda_20261025_0800",
+          "fechaLocal": "2026-10-25",
+          "horaLocal": "08:00",
+          "enPunto": 1792911600000,
+          "hora": 1792911600000
+        },
+        {
+          "id": "ronda_20261025_1000",
+          "fechaLocal": "2026-10-25",
+          "horaLocal": "10:00",
+          "enPunto": 1792918800000,
+          "hora": 1792918800000
+        },
+        {
+          "id": "ronda_20261025_1200",
+          "fechaLocal": "2026-10-25",
+          "horaLocal": "12:00",
+          "enPunto": 1792926000000,
+          "hora": 1792926000000
+        },
+        {
+          "id": "ronda_20261025_1400",
+          "fechaLocal": "2026-10-25",
+          "horaLocal": "14:00",
+          "enPunto": 1792933200000,
+          "hora": 1792933200000
+        },
+        {
+          "id": "ronda_20261025_1600",
+          "fechaLocal": "2026-10-25",
+          "horaLocal": "16:00",
+          "enPunto": 1792940400000,
+          "hora": 1792940400000
+        },
+        {
+          "id": "ronda_20261025_1800",
+          "fechaLocal": "2026-10-25",
+          "horaLocal": "18:00",
+          "enPunto": 1792947600000,
+          "hora": 1792947600000
+        },
+        {
+          "id": "ronda_20261025_2000",
+          "fechaLocal": "2026-10-25",
+          "horaLocal": "20:00",
+          "enPunto": 1792954800000,
+          "hora": 1792954800000
+        }
+      ]
+    },
+    {
+      "ajustes": {
+        "activado": false,
+        "desde_hora": 9,
+        "hasta_hora": 21,
+        "cada_horas": 1,
+        "activo_desde": null,
+        "modificado_en": 0
+      },
+      "zona": "Europe/Madrid",
+      "desde": 1797638400000,
+      "hasta": 1797724800000,
+      "tomas": [],
+      "rondas": []
+    }
+  ],
+  "destinatarios": [
+    {
+      "familiares": [],
+      "por_puesto": [],
+      "escalones": {
+        "0": [],
+        "1": [],
+        "2": [],
+        "3": []
+      }
+    },
+    {
+      "familiares": [
+        {
+          "id": "f1",
+          "orden": null
+        },
+        {
+          "id": "f2",
+          "orden": null
+        }
+      ],
+      "por_puesto": [
+        "f1",
+        "f2"
+      ],
+      "escalones": {
+        "0": [
+          "f1",
+          "f2"
+        ],
+        "1": [
+          "f1",
+          "f2"
+        ],
+        "2": [
+          "f1",
+          "f2"
+        ],
+        "3": [
+          "f1",
+          "f2"
+        ]
+      }
+    },
+    {
+      "familiares": [
+        {
+          "id": "f1",
+          "orden": 2
+        },
+        {
+          "id": "f2",
+          "orden": null
+        },
+        {
+          "id": "f3",
+          "orden": 1
+        }
+      ],
+      "por_puesto": [
+        "f3",
+        "f1"
+      ],
+      "escalones": {
+        "0": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "1": [
+          "f3"
+        ],
+        "2": [
+          "f1"
+        ],
+        "3": [
+          "f1"
+        ]
+      }
+    },
+    {
+      "familiares": [
+        {
+          "id": "f1",
+          "orden": 1
+        }
+      ],
+      "por_puesto": [
+        "f1"
+      ],
+      "escalones": {
+        "0": [
+          "f1"
+        ],
+        "1": [
+          "f1"
+        ],
+        "2": [
+          "f1"
+        ],
+        "3": [
+          "f1"
+        ]
+      }
+    },
+    {
+      "familiares": [
+        {
+          "id": "f1",
+          "orden": 3
+        },
+        {
+          "id": "f2",
+          "orden": 3
+        }
+      ],
+      "por_puesto": [
+        "f1",
+        "f2"
+      ],
+      "escalones": {
+        "0": [
+          "f1",
+          "f2"
+        ],
+        "1": [
+          "f1"
+        ],
+        "2": [
+          "f2"
+        ],
+        "3": [
+          "f2"
+        ]
+      }
+    }
+  ],
+  "motivos": {
+    "toma_sin_confirmar": 5,
+    "ayuda_pedida": 5,
+    "estado_mal": 5,
+    "dolor_nuevo": 4,
+    "ronda_sin_respuesta": 4,
+    "fuera_de_zona": 5,
+    "bateria_baja": 4
+  }
+}

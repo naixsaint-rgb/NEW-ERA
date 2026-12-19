@@ -53,6 +53,9 @@ class _NewEraAppState extends ConsumerState<NewEraApp> {
         _programado = true;
         unawaited(ref.read(programadorAlarmasProvider).reprogramar());
         unawaited(ref.read(planificadorAvisosProvider).reprogramar());
+        // El reloj de la persona recibe la clave y el cartero para
+        // funcionar sin el iPhone (solo en iPhone; en el resto no hace nada).
+        unawaited(ref.read(enviarAlRelojProvider)());
       }
     }, fireImmediately: true);
     // Avisos a la familia desde el móvil de la persona (ntfy): con la app

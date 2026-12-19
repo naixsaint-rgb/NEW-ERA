@@ -2808,6 +2808,9 @@ class AppLocalizationsEs extends AppLocalizations {
   String get envioMotivoFueraZona => 'Salió de la zona segura';
 
   @override
+  String get envioMotivoBateriaReloj => 'Al reloj le queda poca batería';
+
+  @override
   String get ubicHoyApagada => 'Ubicación apagada';
 
   @override

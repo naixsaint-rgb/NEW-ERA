@@ -123,9 +123,11 @@ jobs:
           flutter pub get
           flutter build ios --debug --no-codesign
 
-  # Núcleo del reloj (watch/NewEraNucleo): protocolo y cifrado del cartero en
-  # Swift, comprobado contra los vectores que genera el código Dart
-  # (app/test/vectores_reloj_test.dart). Corre en macOS (CryptoKit).
+  # Reloj: núcleo (watch/NewEraNucleo, protocolo, cifrado, horarios y avisos
+  # en Swift, comprobado contra los vectores que genera el código Dart:
+  # app/test/vectores_reloj_test.dart y
+  # app/packages/safety_core/test/vectores_horarios_reloj_test.dart) y la app
+  # de watchOS (watch/NewEraReloj). Corre en macOS (CryptoKit, Xcode).
   reloj:
     runs-on: macos-26
     steps:
@@ -140,6 +142,27 @@ jobs:
       - name: Pruebas del núcleo del reloj
         working-directory: watch/NewEraNucleo
         run: swift test
+      # App de watchOS (watch/project.yml): el proyecto de Xcode lo genera
+      # XcodeGen aquí; no está en el repositorio. Se compila sin firmar.
+      - name: Generar el proyecto del reloj (XcodeGen)
+        working-directory: watch
+        run: |
+          brew install xcodegen
+          xcodegen --version
+          xcodegen generate
+      - name: Compilar la app del reloj sin firmar
+        working-directory: watch
+        run: |
+          if ! xcodebuild -showsdks | grep -qi watchsimulator; then
+            sudo xcodebuild -downloadPlatform watchOS
+          fi
+          xcodebuild -showsdks | grep -i watch
+          set -o pipefail
+          xcodebuild -project NewEraReloj.xcodeproj -scheme NewEraReloj \
+            -destination 'generic/platform=watchOS Simulator' \
+            -configuration Debug \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
+            build 2>&1 | tail -300
 
   apk:
     needs: pruebas

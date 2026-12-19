@@ -33,6 +33,7 @@ import 'plataforma/camara/archivos_clip_disco.dart';
 import 'plataforma/camara/camara_comprobacion.dart';
 import 'plataforma/camara/camara_movil.dart';
 import 'plataforma/camara/camara_simulada.dart';
+import 'plataforma/reloj/enlace_reloj.dart';
 import 'plataforma/video/visor_clip.dart';
 import 'plataforma/video/visor_clip_movil.dart';
 import 'cripto/cifrado_sobres.dart';
@@ -82,6 +83,34 @@ final servicioAlarmasProvider = Provider<ServicioAlarmas>((ref) {
     _ => const AlarmasNoDisponibles(),
   };
 });
+
+/// Apple Watch de la persona (WatchConnectivity) en iPhone; en el resto, sin
+/// reloj.
+final enlaceRelojProvider = Provider<EnlaceReloj>((ref) {
+  if (kIsWeb) return const EnlaceRelojNulo();
+  return defaultTargetPlatform == TargetPlatform.iOS
+      ? EnlaceRelojCanal()
+      : const EnlaceRelojNulo();
+});
+
+/// Manda al reloj la clave del círculo, los ids y el cartero. Lo llama el
+/// perfil de la persona al arrancar (también tras unirse a otro círculo, que
+/// reinicia la app). Sin clave o sin cartero no manda nada. Nunca lanza.
+final enviarAlRelojProvider = Provider<Future<EnvioReloj> Function()>(
+  (ref) => () async {
+    try {
+      final datos = await DatosReloj.leer(
+        almacen: ref.read(almacenSeguroProvider),
+        contexto: ref.read(contextoProvider),
+        config: ref.read(configSyncProvider),
+      );
+      if (datos == null) return EnvioReloj.noDisponible;
+      return await ref.read(enlaceRelojProvider).enviar(datos);
+    } catch (_) {
+      return EnvioReloj.noDisponible;
+    }
+  },
+);
 
 /// Carpeta de los vídeos y fotos de comprobación: documentos de la app en el
 /// móvil; en la demo web, la memoria.

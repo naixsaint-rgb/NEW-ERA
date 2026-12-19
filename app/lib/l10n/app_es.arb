@@ -2152,6 +2152,7 @@
   },
   "semaforoFueraZona": "Fuera de la zona segura",
   "envioMotivoFueraZona": "Salió de la zona segura",
+  "envioMotivoBateriaReloj": "Al reloj le queda poca batería",
   "ubicHoyApagada": "Ubicación apagada",
   "ubicHoyApagadaSub": "Toca para ver cómo encenderla",
   "ubicHoyEnCasa": "En casa",
