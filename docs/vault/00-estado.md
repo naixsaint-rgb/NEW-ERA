@@ -44,6 +44,9 @@ Actualizado: 2026-12-19 (sesión 5). Plan vigente: [[planes/PLAN-v3]]. Interfaz:
   en `CLAUDE.md`. Catálogo con presencia simulada (44 filas) y tema nuevo Ray Peat (72): 16 temas, 763 filas.
 - Bloqueo detectado el 19/12: el flujo «Mapas» no se puede lanzar porque `main` solo tiene el README; GitHub solo
   ofrece los flujos manuales que están en la rama principal. Sin la Release `mapas`, la app no tiene mapa que bajar.
+- Sesión 6 (19/12): mapas generados (19 comunidades); iPhone + Apple Watch Series 12 con datos, reloj independiente;
+  la CI compila en un Mac de GitHub la app de iPhone (AlarmKit incluido) y la app del reloj, las dos sin firmar y sin
+  avisos (ADR-0014). Lo único que falta para instalarlas es la cuenta de Apple Developer.
 - Pendiente de la sesión 2: lo que no existe sigue marcado "llega en la semana N" (pulso, pasos y sueño con el reloj;
   vistas Ayer y Semana con respuestas). El aviso a la familia que anuncian Hoy y Resumen es el escalado
   configurado; el envío real llega en la semana 4 del plan.
